@@ -1,4 +1,4 @@
-# DevTinder
+# DevTinder (devtinder-fe)
 
 ## Local development
 
